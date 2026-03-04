@@ -1,0 +1,53 @@
+.navbar {
+  /* Header area that sits above the main content */
+  position: relative;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: auto;
+  background: transparent;
+  box-shadow: none;
+  z-index: 10;
+  display: block;
+  /* reduced vertical padding so logout sits closer to content */
+  padding: 8px 24px;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  /* move the right-aligned controls into the main content column so
+     the logout button lines up with page content (sidebar offset = 20%) */
+  margin-left: 20%;
+  max-width: calc(100% - 20%);
+  padding-right: 20px; /* match .page-container padding */
+}
+
+/* Logout button: larger pill-style used in main app */
+.btn-logout {
+  padding: 10px 28px;
+  background: white;
+  border: 2px solid #d0dce8;
+  color: #5a6c7d;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.btn-logout:hover {
+  background: #f5f8fa;
+  border-color: #3b9de8;
+  color: #3b9de8;
+}
+
+@media (max-width: 768px) {
+  .navbar-right {
+    margin-left: 0;
+    max-width: 100%;
+    padding-right: 14px;
+  }
+}
